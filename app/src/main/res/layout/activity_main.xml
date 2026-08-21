@@ -56,7 +56,7 @@
             android:paddingTop="15dp"
             android:paddingEnd="20dp"
             android:paddingBottom="5dp"
-            android:text="Name: Mohith Gowda"
+            android:text="Name: Yashas B Reddy"
             android:textColor="#333333"
             android:textSize="17sp" />
 
@@ -69,7 +69,7 @@
             android:paddingTop="5dp"
             android:paddingEnd="20dp"
             android:paddingBottom="20dp"
-            android:text="USN: 25MCAR0227"
+            android:text="USN: 25MCAR0231"
             android:textColor="#333333"
             android:textSize="17sp" />
 

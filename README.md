@@ -2,8 +2,8 @@
 
 ## Student Information
 
-**Name:** Mohit Gowda  
-**USN:** 25MCAR0227
+**Name:** Yashas B Reddy
+**USN:** 25MCAR0231
 
 ---
 
